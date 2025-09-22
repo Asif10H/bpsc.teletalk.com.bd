@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* main container section*/
+.main-container {
+    /* border: 2px solid indigo; */
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 1px;
+    border-radius: 10px;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+}
+
+/*  header section*/
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #89AED8;
+    background-color: #B3CBE6;
+}
+
+.top-logo {
+    display: inline-block;
+    width: 75px;
+    height: 75px;
+}
+
+.header-box-2 h1,
+.header-box-2 h2 {
+    color: #024D75;
+}
+
+/* nav section */
+.nav-container {
+    width: calc(100% - 20px);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #89AED8;
+    background-color: #025A8A;
+}
+
+ul {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+ul li {
+    color: white;
+    padding-right: 20px;
+}
+
+ul li a {
+    padding: 20px;
+    text-decoration: none;
+    color: #3CF;
+}
+
+ul>li>a:hover {
+    color: #09F;
+}
+
+.sty-none {
+    list-style: none;
+}
+
+.home-btn {
+    font-weight: bold;
+}
+
+/* content section*/
+
+.content {
+    border-radius: 4px;
+    border: 1px solid #89AED8;
+    background-color: #C9DAED;
+    margin: 10px;
+    padding: 10px;
+}
+
+/* contant section */
+
+.content h2{
+    font-size: 12px;
+    margin-bottom: 12px;
+    color: #323a89;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.content p {
+    margin-bottom: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.bullet{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+/* footer-section */
+.footer-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #89AED8;
+    background-color: #C9DAED;
+}
